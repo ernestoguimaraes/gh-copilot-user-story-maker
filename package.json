@@ -1,0 +1,25 @@
+{
+  "name": "ghc-electron-ui",
+  "version": "1.0.0",
+  "description": "Modern Electron UI for GitHub Copilot with local storage and creativity scoring",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev"
+  },
+  "keywords": [
+    "electron",
+    "github-copilot",
+    "ai",
+    "chat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^35.7.5"
+  },
+  "dependencies": {
+    "@github/copilot-sdk": "^0.1.25"
+  }
+}
