@@ -20,6 +20,6 @@
     "electron": "^35.7.5"
   },
   "dependencies": {
-    "@github/copilot-sdk": "^0.1.25"
+    "@github/copilot-sdk": "^0.1.32"
   }
 }
